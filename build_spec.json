@@ -1,0 +1,25 @@
+{
+  "id": "N3",
+  "name": "Abusara Jewelry (Adnan & Omar)",
+  "slug": "abusara-jewelry",
+  "arabic_name": "مجوهرات أبوسارة",
+  "phone": "+962799070487",
+  "whatsapp": "962799070487",
+  "category": "jewelry store",
+  "address": "Al-Qimma St, Swefieh, Amman",
+  "hours_hint": "til 9PM",
+  "scout_notes": "مجوهرات أبوسارة عدنان وعمر; IG-only; 4.9★ (141); family-run; Swefieh + Khalda branches",
+  "facebook_url": "",
+  "instagram_url": "https://instagram.com/abusarajewelry",
+  "maps_url": "https://www.google.com/maps/place/Abusara+Jewelry/@31.956731,35.8654066,17z/data=!4m2!3m1!1s0x151ca1b752ebab95:0x9101d979dd1dce7b",
+  "lat": "31.956731",
+  "lng": "35.8654066",
+  "map_embed": "https://maps.google.com/maps?q=31.956731,35.8654066&z=17&hl=ar&output=embed",
+  "photos": [
+    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHuf9_vHoALRnN93oXeX0ka9cGidrYdlTXv1GCKrhhcWPSECVk8k0oOnHQs-9uZvFXhAHzUSnc0LXkJnwur0Xo96pOE6FWPFByk3ylr9-csmKad0i6LKcgAxGuZs-foiSt6VsgX=w1280-h960-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHcrtEhZujKSk3VN9A5TTSeRu8uE9AMYdUiLkwULjLy75GzWZbzX8UUbaT_9ohSY8aZlJLuWc1HY9HOWWqn9hxfXmB_GibN7PJC3ScbkqKH7tH5fq2xrEgMnloYSSD6fk0opg=w1280-h960-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHnYZb5xwpFX06TdFAO16Mvu4rkBJ4cwJ6w0zrCBRBnC5LUkLJu2pcJa0xHo0iDozek69CZvrgejbNUXe48VhPLcJ2lR9FxdZJNC_CCYHOLIzX09h9EQOs4f6kxJFKQIotnvlc6=w1280-h960-k-no"
+  ],
+  "repo": "demo-abusara-jewelry",
+  "demo_url": "https://aro-software.github.io/demo-abusara-jewelry/"
+}

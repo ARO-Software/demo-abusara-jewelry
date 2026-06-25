@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>مجوهرات أبوسارة · عدنان وعمر — صياغة ذهبية عائلية في عمّان</title>
+<meta name="description" content="مجوهرات أبوسارة (عدنان وعمر) — بيت صياغة ذهبية عائلي في الصويفية وخلدا بعمّان. قطع مصاغة بإتقان، نقش عربي بالطلب، وخدمة شخصية بثقة جيلين. تقييم ٤٫٩ نجوم." />
+<meta name="theme-color" content="#1f3b30" />
+<meta property="og:title" content="مجوهرات أبوسارة · عدنان وعمر" />
+<meta property="og:description" content="بيت صياغة ذهبية عائلي في عمّان — الصويفية وخلدا. صُمّم بإتقان، يُلبَس بثقة." />
+<meta property="og:type" content="website" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Reem+Kufi:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+
+<style>
+/* ============================================================
+   مجوهرات أبوسارة — ART DIRECTION
+   Ivory parchment · warm gold leaf · deep emerald accent.
+   Family-run, established, quietly luxurious. RTL-first.
+   ============================================================ */
+:root{
+  --ivory:        #f6f0e6;   /* page parchment */
+  --ivory-deep:   #efe6d6;
+  --cream-card:   #fbf7ef;
+  --ink:          #211c14;   /* near-black warm */
+  --ink-soft:     #4a4133;
+  --emerald:      #1f3b30;   /* deep emerald — trust */
+  --emerald-2:    #2c5446;
+  --gold:         #b08838;   /* classic warm gold */
+  --gold-bright:  #dcb45a;   /* lit gold for accents */
+  --gold-bright2: #e7c66b;
+  --gold-line:    #cba35e;   /* gold hairline borders */
+  --hair:         rgba(33,28,20,.14);
+
+  --shadow-soft: 0 18px 50px -28px rgba(31,59,48,.55);
+  --shadow-card: 0 30px 70px -40px rgba(33,28,20,.55);
+
+  --serif-ar:  "Amiri", serif;
+  --kufi-ar:   "Reem Kufi", sans-serif;
+  --serif-lat: "Cormorant Garamond", serif;
+
+  --maxw: 1180px;
+  --ease: cubic-bezier(.22,.61,.36,1);
+}
+
+*{ box-sizing:border-box; margin:0; padding:0; }
+html{ scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
+@media (prefers-reduced-motion:reduce){ html{ scroll-behavior:auto; } }
+
+body{
+  font-family:var(--serif-ar);
+  color:var(--ink);
+  background:var(--ivory);
+  line-height:1.85;
+  overflow-x:hidden;
+  text-rendering:optimizeLegibility;
+  -webkit-font-smoothing:antialiased;
+  /* layered parchment atmosphere */
+  background-image:
+    radial-gradient(120% 70% at 85% -10%, rgba(176,136,56,.10), transparent 60%),
+    radial-gradient(90% 60% at 0% 105%, rgba(31,59,48,.08), transparent 60%);
+  background-attachment:fixed;
+}
+/* subtle grain overlay */
+body::before{
+  content:""; position:fixed; inset:0; z-index:0; pointer-events:none;
+  opacity:.5; mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.035'/%3E%3C/svg%3E");
+}
+img{ max-width:100%; display:block; }
+a{ color:inherit; text-decoration:none; }
+::selection{ background:var(--emerald); color:var(--gold-bright); }
+
+.wrap{ width:min(100% - 2.4rem, var(--maxw)); margin-inline:auto; position:relative; z-index:1; }
+
+/* ---------- Type scale ---------- */
+.eyebrow{
+  font-family:var(--kufi-ar); font-weight:600;
+  font-size:clamp(.72rem,.68rem + .5vw,.86rem);
+  letter-spacing:.08em; color:var(--gold);
+  display:inline-flex; align-items:center; gap:.6rem;
+}
+.eyebrow::before{ content:""; width:clamp(20px,6vw,42px); height:1px; background:linear-gradient(90deg,transparent,var(--gold)); }
+.section-title{
+  font-family:var(--serif-ar); font-weight:700;
+  font-size:clamp(2rem,1.5rem + 3.6vw,3.5rem);
+  line-height:1.18; letter-spacing:-.01em; color:var(--emerald);
+}
+.lead{ font-size:clamp(1.05rem,1rem + .5vw,1.3rem); color:var(--ink-soft); }
+
+/* ============================================================
+   HEADER — sticky, condenses on scroll
+   ============================================================ */
+.site-header{
+  position:fixed; inset-block-start:0; inset-inline:0; z-index:50;
+  display:flex; align-items:center; justify-content:space-between;
+  gap:1rem; padding:clamp(.9rem,2.4vw,1.5rem) clamp(1.1rem,4vw,2.4rem);
+  transition:padding .45s var(--ease), background .45s var(--ease), box-shadow .45s var(--ease), border-color .45s var(--ease);
+  border-bottom:1px solid transparent;
+}
+.site-header.scrolled{
+  padding-block:.6rem;
+  background:rgba(246,240,230,.86);
+  backdrop-filter:blur(14px) saturate(120%);
+  -webkit-backdrop-filter:blur(14px) saturate(120%);
+  border-bottom-color:var(--hair);
+  box-shadow:0 10px 30px -22px rgba(33,28,20,.5);
+}
+/* logotype */
+.brand{ display:flex; align-items:center; gap:.7rem; line-height:1; }
+.brand .mark{
+  width:clamp(38px,9vw,46px); height:clamp(38px,9vw,46px); flex:0 0 auto;
+  display:grid; place-items:center; border-radius:50%;
+  border:1.4px solid var(--gold); color:var(--emerald);
+  background:radial-gradient(circle at 30% 25%, #fff8e8, var(--cream-card));
+  font-family:var(--serif-lat); font-weight:600; font-size:clamp(1rem,3vw,1.25rem);
+  letter-spacing:.02em; box-shadow:inset 0 0 0 3px rgba(255,255,255,.5);
+  transition:transform .5s var(--ease);
+}
+.brand:hover .mark{ transform:rotate(-8deg) scale(1.05); }
+.brand .name{ display:flex; flex-direction:column; gap:.05rem; }
+.brand .name .ar{
+  font-family:var(--serif-ar); font-weight:700; color:var(--ink);
+  font-size:clamp(1.05rem,3vw,1.35rem); letter-spacing:.01em;
+}
+.brand .name .sub{
+  font-family:var(--kufi-ar); font-weight:500; color:var(--gold);
+  font-size:clamp(.6rem,1.8vw,.72rem); letter-spacing:.06em;
+}
+.nav{ display:none; align-items:center; gap:clamp(1.2rem,2.6vw,2.2rem); }
+.nav a{
+  font-family:var(--kufi-ar); font-weight:500; font-size:.96rem; color:var(--ink-soft);
+  position:relative; padding-block:.3rem; transition:color .3s var(--ease);
+}
+.nav a::after{
+  content:""; position:absolute; inset-block-end:0; inset-inline-end:0; height:1.5px; width:0;
+  background:var(--gold); transition:width .35s var(--ease);
+}
+.nav a:hover{ color:var(--emerald); }
+.nav a:hover::after{ width:100%; }
+.header-cta{
+  display:none; align-items:center; gap:.5rem;
+  font-family:var(--kufi-ar); font-weight:600; font-size:.92rem;
+  padding:.6rem 1.15rem; border-radius:999px;
+  background:var(--emerald); color:var(--ivory);
+  box-shadow:0 10px 24px -14px rgba(31,59,48,.8); transition:transform .3s var(--ease), background .3s;
+}
+.header-cta:hover{ transform:translateY(-2px); background:var(--emerald-2); }
+@media(min-width:880px){ .nav{ display:flex; } .header-cta{ display:inline-flex; } }
+
+/* ============================================================
+   HERO
+   ============================================================ */
+.hero{
+  position:relative; min-height:100svh;
+  display:grid; align-items:center;
+  padding-block:clamp(7rem,18vw,9rem) clamp(3rem,8vw,5rem);
+  overflow:hidden;
+}
+.hero::after{ /* gold hairline frame inside hero */
+  content:""; position:absolute; inset:clamp(14px,3vw,26px);
+  border:1px solid rgba(176,136,56,.28); pointer-events:none; z-index:0;
+}
+.hero-grid{
+  display:grid; gap:clamp(2rem,5vw,3.5rem);
+  grid-template-columns:1fr;
+  align-items:center;
+}
+.hero-copy{ position:relative; z-index:2; }
+.hero h1{
+  font-family:var(--serif-ar); font-weight:700; color:var(--emerald);
+  font-size:clamp(2.6rem,1.6rem + 8vw,5.6rem); line-height:1.05; letter-spacing:-.015em;
+  margin-block:.6rem .2rem;
+}
+.hero h1 .accent{
+  display:block; font-family:var(--serif-lat); font-style:italic; font-weight:500;
+  color:var(--gold); font-size:.42em; letter-spacing:.04em; margin-top:.35rem;
+}
+.hero .who{
+  font-family:var(--kufi-ar); font-weight:500; color:var(--ink-soft);
+  font-size:clamp(1rem,.9rem + .7vw,1.25rem); margin-top:.4rem;
+}
+.hero p.lead{ margin-top:clamp(1.1rem,3vw,1.6rem); max-width:46ch; }
+.hero-actions{ display:flex; flex-wrap:wrap; gap:.8rem; margin-top:clamp(1.6rem,4vw,2.2rem); }
+
+/* buttons */
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:.6rem;
+  font-family:var(--kufi-ar); font-weight:600; font-size:clamp(.95rem,2.6vw,1.02rem);
+  min-height:52px; padding:.85rem 1.6rem; border-radius:999px; cursor:pointer; border:1px solid transparent;
+  transition:transform .3s var(--ease), box-shadow .3s var(--ease), background .3s var(--ease), color .3s;
+  position:relative; overflow:hidden;
+}
+.btn svg{ width:1.15em; height:1.15em; flex:0 0 auto; }
+.btn-gold{ background:linear-gradient(135deg,var(--gold-bright),var(--gold)); color:#2a200c;
+  box-shadow:0 16px 34px -16px rgba(176,136,56,.85); }
+.btn-gold:hover{ transform:translateY(-3px); box-shadow:0 22px 44px -16px rgba(176,136,56,.95); }
+.btn-emerald{ background:var(--emerald); color:var(--ivory); box-shadow:0 16px 34px -18px rgba(31,59,48,.85); }
+.btn-emerald:hover{ transform:translateY(-3px); background:var(--emerald-2); }
+.btn-ghost{ background:transparent; color:var(--emerald); border-color:rgba(31,59,48,.32); }
+.btn-ghost:hover{ transform:translateY(-3px); border-color:var(--emerald); background:rgba(31,59,48,.05); }
+.btn-wa{ background:#1faf59; color:#fff; box-shadow:0 16px 34px -16px rgba(31,175,89,.7); }
+.btn-wa:hover{ transform:translateY(-3px); background:#159b4d; }
+
+/* hero visual stack */
+.hero-visual{ position:relative; z-index:1; }
+.hero-photo{
+  position:relative; border-radius:14px; overflow:hidden;
+  box-shadow:var(--shadow-card); border:1px solid rgba(176,136,56,.3);
+  aspect-ratio:4/5;
+}
+.hero-photo img{ width:100%; height:100%; object-fit:cover; transform:scale(1.06); transition:transform 1.4s var(--ease); }
+.hero-visual:hover .hero-photo img{ transform:scale(1.12); }
+.hero-photo::after{ content:""; position:absolute; inset:0; background:linear-gradient(180deg,transparent 55%,rgba(31,59,48,.4)); }
+.hero-badge{
+  position:absolute; inset-block-end:-22px; inset-inline-start:-18px; z-index:3;
+  background:var(--cream-card); border:1px solid var(--gold-line); border-radius:12px;
+  padding:.9rem 1.1rem; box-shadow:var(--shadow-soft);
+  display:flex; align-items:center; gap:.7rem;
+}
+.hero-badge .stars{ color:var(--gold); font-size:1.1rem; letter-spacing:.05em; line-height:1; }
+.hero-badge .num{ font-family:var(--serif-lat); font-weight:600; font-size:1.5rem; color:var(--emerald); line-height:1; }
+.hero-badge .cap{ font-family:var(--kufi-ar); font-size:.72rem; color:var(--ink-soft); }
+.hero-floating{
+  position:absolute; inset-block-start:-14px; inset-inline-end:-14px; z-index:3;
+  background:var(--emerald); color:var(--ivory); border-radius:50%;
+  width:clamp(78px,20vw,104px); height:clamp(78px,20vw,104px);
+  display:grid; place-items:center; text-align:center; box-shadow:var(--shadow-soft);
+  font-family:var(--kufi-ar); font-weight:600; font-size:clamp(.62rem,2vw,.72rem); line-height:1.4;
+  padding:.6rem;
+}
+.hero-floating b{ font-family:var(--serif-lat); font-size:1.4em; color:var(--gold-bright); display:block; }
+
+@media(min-width:880px){
+  .hero-grid{ grid-template-columns:1.05fr .95fr; }
+  .hero-badge{ inset-inline-start:-32px; inset-block-end:-30px; padding:1.1rem 1.4rem; }
+}
+
+/* marquee strip of trust tokens */
+.trust-strip{
+  border-block:1px solid var(--hair); background:rgba(251,247,239,.6);
+  overflow:hidden; position:relative; z-index:1;
+}
+.trust-track{
+  display:flex; gap:clamp(1.6rem,5vw,3.5rem); align-items:center;
+  white-space:nowrap; padding-block:clamp(.7rem,2vw,1rem);
+  font-family:var(--serif-lat); font-style:italic; font-size:clamp(1rem,2.6vw,1.3rem); color:var(--emerald);
+  width:max-content; animation:marquee 32s linear infinite;
+}
+.trust-track span{ display:inline-flex; align-items:center; gap:.7rem; }
+.trust-track span::after{ content:"✦"; color:var(--gold); font-style:normal; font-size:.7em; }
+@keyframes marquee{ from{ transform:translateX(0); } to{ transform:translateX(50%); } }
+@media (prefers-reduced-motion:reduce){ .trust-track{ animation:none; } }
+
+/* ============================================================
+   Generic section spacing + reveal
+   ============================================================ */
+section{ padding-block:clamp(4rem,11vw,7.5rem); position:relative; }
+.sec-head{ max-width:62ch; margin-bottom:clamp(2rem,5vw,3.2rem); }
+.sec-head .section-title{ margin-top:.6rem; }
+.sec-head p{ margin-top:1rem; }
+
+.reveal{ opacity:0; transform:translateY(28px); transition:opacity .9s var(--ease), transform .9s var(--ease); }
+.reveal.in{ opacity:1; transform:none; }
+.reveal.d1{ transition-delay:.08s; } .reveal.d2{ transition-delay:.16s; }
+.reveal.d3{ transition-delay:.24s; } .reveal.d4{ transition-delay:.32s; }
+@media (prefers-reduced-motion:reduce){ .reveal{ opacity:1; transform:none; transition:none; } }
+
+/* ============================================================
+   ABOUT — نبذة
+   ============================================================ */
+.about{ background:linear-gradient(180deg,transparent, rgba(31,59,48,.04)); }
+.about-grid{ display:grid; gap:clamp(2rem,5vw,3.5rem); grid-template-columns:1fr; align-items:center; }
+.about-photo{ position:relative; border-radius:14px; overflow:hidden; box-shadow:var(--shadow-card);
+  border:1px solid rgba(176,136,56,.3); aspect-ratio:3/4; }
+.about-photo img{ width:100%; height:100%; object-fit:cover; transition:transform 1.2s var(--ease); }
+.about-photo:hover img{ transform:scale(1.06); }
+.about-photo .seal{
+  position:absolute; inset-block-end:1rem; inset-inline-start:1rem;
+  font-family:var(--serif-lat); font-style:italic; color:var(--ivory);
+  text-shadow:0 2px 14px rgba(0,0,0,.5); font-size:1.1rem;
+}
+.about blockquote{
+  font-family:var(--serif-ar); font-weight:400; font-style:italic;
+  font-size:clamp(1.35rem,1rem + 2.2vw,2rem); line-height:1.6; color:var(--emerald);
+  margin-block:clamp(1.4rem,4vw,2rem); padding-inline-start:1.2rem;
+  border-inline-start:3px solid var(--gold);
+}
+.about p + p{ margin-top:1rem; }
+.signature{
+  margin-top:1.6rem; font-family:var(--serif-lat); font-style:italic;
+  font-size:1.4rem; color:var(--gold); display:flex; align-items:center; gap:.6rem;
+}
+.signature small{ font-family:var(--kufi-ar); font-style:normal; font-size:.78rem; color:var(--ink-soft); }
+@media(min-width:880px){ .about-grid{ grid-template-columns:.9fr 1.1fr; } }
+
+/* stat row */
+.stats{ display:grid; grid-template-columns:repeat(3,1fr); gap:1px; margin-top:clamp(2rem,5vw,3rem);
+  background:var(--hair); border:1px solid var(--hair); border-radius:12px; overflow:hidden; }
+.stat{ background:var(--cream-card); padding:clamp(1.1rem,3vw,1.6rem) .8rem; text-align:center; }
+.stat .v{ font-family:var(--serif-lat); font-weight:600; color:var(--emerald);
+  font-size:clamp(1.6rem,1rem + 3.5vw,2.6rem); line-height:1; }
+.stat .l{ font-family:var(--kufi-ar); font-size:clamp(.66rem,2.2vw,.8rem); color:var(--ink-soft); margin-top:.4rem; }
+
+/* ============================================================
+   COLLECTIONS — المجموعات
+   ============================================================ */
+.collections{ background:var(--emerald); color:var(--ivory); position:relative; overflow:hidden; }
+.collections::before{ content:""; position:absolute; inset:0;
+  background:radial-gradient(120% 80% at 90% 0%, rgba(176,136,56,.22),transparent 55%); pointer-events:none; }
+.collections .eyebrow{ color:var(--gold-bright); }
+.collections .section-title{ color:var(--ivory); }
+.collections .sec-head p{ color:rgba(246,240,230,.78); }
+.coll-grid{ display:grid; gap:1.1rem; grid-template-columns:1fr; }
+.coll-card{
+  position:relative; border:1px solid rgba(176,136,56,.35); border-radius:14px;
+  padding:clamp(1.4rem,4vw,2rem); background:rgba(255,255,255,.03);
+  display:flex; flex-direction:column; gap:.6rem;
+  transition:transform .5s var(--ease), border-color .5s, background .5s;
+  overflow:hidden;
+}
+.coll-card::after{ content:""; position:absolute; inset-block-start:0; inset-inline-end:0;
+  width:0; height:2px; background:linear-gradient(90deg,var(--gold-bright),transparent); transition:width .6s var(--ease); }
+.coll-card:hover{ transform:translateY(-6px); border-color:var(--gold); background:rgba(255,255,255,.06); }
+.coll-card:hover::after{ width:100%; }
+.coll-num{ font-family:var(--serif-lat); font-style:italic; color:var(--gold-bright); font-size:1.1rem; opacity:.85; }
+.coll-card h3{ font-family:var(--serif-ar); font-weight:700; font-size:clamp(1.35rem,3.5vw,1.7rem); color:var(--ivory); }
+.coll-card p{ color:rgba(246,240,230,.74); font-size:.98rem; }
+.coll-card .tag{ font-family:var(--kufi-ar); font-size:.74rem; color:var(--gold-bright); letter-spacing:.04em; margin-top:.3rem; }
+@media(min-width:720px){ .coll-grid{ grid-template-columns:1fr 1fr; } }
+@media(min-width:1000px){ .coll-grid{ grid-template-columns:repeat(3,1fr); } .coll-card.wide{ grid-column:span 1; } }
+
+/* ============================================================
+   GALLERY — المعرض
+   ============================================================ */
+.gallery .sec-head{ display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:1rem; max-width:none; }
+.g-grid{ display:grid; gap:1rem; grid-template-columns:1fr; }
+.g-item{ position:relative; border-radius:14px; overflow:hidden; box-shadow:var(--shadow-soft);
+  border:1px solid rgba(176,136,56,.25); cursor:pointer; }
+.g-item img{ width:100%; height:100%; object-fit:cover; transition:transform 1.3s var(--ease); }
+.g-item:hover img{ transform:scale(1.08); }
+.g-item::after{ content:""; position:absolute; inset:0; opacity:0;
+  background:linear-gradient(180deg,transparent 50%,rgba(31,59,48,.55)); transition:opacity .5s var(--ease); }
+.g-item:hover::after{ opacity:1; }
+.g-cap{ position:absolute; inset-block-end:1rem; inset-inline-start:1rem; z-index:2; color:var(--ivory);
+  font-family:var(--serif-ar); font-weight:700; font-size:1.05rem; opacity:0; transform:translateY(8px);
+  transition:opacity .5s var(--ease), transform .5s var(--ease); text-shadow:0 2px 12px rgba(0,0,0,.5); }
+.g-item:hover .g-cap{ opacity:1; transform:none; }
+.g-item.tall{ aspect-ratio:3/4; }
+.g-item.wide{ aspect-ratio:16/11; }
+@media(min-width:720px){
+  .g-grid{ grid-template-columns:1.3fr 1fr; grid-auto-rows:1fr; }
+  .g-item.feature{ grid-row:span 2; }
+}
+
+/* ============================================================
+   VISIT — hours + map
+   ============================================================ */
+.visit{ background:linear-gradient(180deg, rgba(31,59,48,.04), transparent); }
+.visit-grid{ display:grid; gap:clamp(1.6rem,4vw,2.6rem); grid-template-columns:1fr; }
+.hours-card{ background:var(--cream-card); border:1px solid var(--gold-line); border-radius:16px;
+  padding:clamp(1.6rem,4vw,2.4rem); box-shadow:var(--shadow-soft); }
+.hours-card h3{ font-family:var(--serif-ar); font-weight:700; color:var(--emerald); font-size:1.5rem; margin-bottom:.3rem; }
+.open-pill{ display:inline-flex; align-items:center; gap:.5rem; font-family:var(--kufi-ar); font-weight:600;
+  font-size:.82rem; color:#159b4d; background:rgba(31,175,89,.12); border:1px solid rgba(31,175,89,.3);
+  padding:.35rem .85rem; border-radius:999px; margin-bottom:1.2rem; }
+.open-pill .dot{ width:8px; height:8px; border-radius:50%; background:#1faf59; box-shadow:0 0 0 0 rgba(31,175,89,.5); animation:pulse 2.4s infinite; }
+@keyframes pulse{ 0%{ box-shadow:0 0 0 0 rgba(31,175,89,.5);} 70%{ box-shadow:0 0 0 9px rgba(31,175,89,0);} 100%{ box-shadow:0 0 0 0 rgba(31,175,89,0);} }
+@media (prefers-reduced-motion:reduce){ .open-pill .dot{ animation:none; } }
+.hours-list{ list-style:none; }
+.hours-list li{ display:flex; justify-content:space-between; gap:1rem; align-items:baseline;
+  padding-block:.7rem; border-bottom:1px dashed var(--hair); font-size:1rem; }
+.hours-list li:last-child{ border-bottom:0; }
+.hours-list .day{ font-family:var(--kufi-ar); color:var(--ink); font-weight:500; }
+.hours-list .time{ font-family:var(--serif-lat); color:var(--emerald); font-weight:600; font-size:1.1rem; letter-spacing:.02em; }
+.branches{ display:grid; gap:.9rem; margin-top:1.4rem; }
+.branch{ display:flex; gap:.8rem; align-items:flex-start; padding:.9rem 1rem;
+  border:1px solid var(--hair); border-radius:12px; background:var(--ivory); }
+.branch .pin{ color:var(--gold); flex:0 0 auto; margin-top:.15rem; }
+.branch b{ font-family:var(--kufi-ar); color:var(--emerald); font-weight:600; }
+.branch span{ display:block; font-size:.9rem; color:var(--ink-soft); }
+.map-frame{ border-radius:16px; overflow:hidden; box-shadow:var(--shadow-card);
+  border:1px solid var(--gold-line); min-height:340px; height:100%; position:relative; }
+.map-frame iframe{ width:100%; height:100%; min-height:340px; border:0; display:block; filter:saturate(.92); }
+.map-actions{ margin-top:1rem; }
+@media(min-width:880px){ .visit-grid{ grid-template-columns:1fr 1.05fr; align-items:stretch; } }
+
+/* ============================================================
+   CONTACT — تواصل معنا
+   ============================================================ */
+.contact{ background:var(--emerald); color:var(--ivory); position:relative; overflow:hidden; }
+.contact::before{ content:""; position:absolute; inset:0;
+  background:radial-gradient(100% 100% at 0% 0%, rgba(176,136,56,.18),transparent 55%); pointer-events:none; }
+.contact .wrap{ display:grid; gap:clamp(2rem,5vw,3.5rem); grid-template-columns:1fr; align-items:center; }
+.contact .eyebrow{ color:var(--gold-bright); }
+.contact h2{ font-family:var(--serif-ar); font-weight:700; color:var(--ivory);
+  font-size:clamp(2rem,1.4rem + 4vw,3.4rem); line-height:1.2; margin-top:.6rem; }
+.contact .lead{ color:rgba(246,240,230,.8); margin-top:1rem; max-width:48ch; }
+.contact-actions{ display:flex; flex-direction:column; gap:.9rem; margin-top:1.8rem; }
+.contact-channels{ display:grid; gap:.8rem; }
+.channel{ display:flex; align-items:center; gap:1rem; padding:1rem 1.2rem;
+  border:1px solid rgba(176,136,56,.35); border-radius:14px; background:rgba(255,255,255,.04);
+  transition:transform .4s var(--ease), border-color .4s, background .4s; }
+.channel:hover{ transform:translateX(-6px); border-color:var(--gold); background:rgba(255,255,255,.07); }
+.channel .ic{ width:46px; height:46px; flex:0 0 auto; border-radius:50%; display:grid; place-items:center;
+  background:rgba(176,136,56,.18); color:var(--gold-bright); }
+.channel .ic svg{ width:22px; height:22px; }
+.channel .meta{ display:flex; flex-direction:column; line-height:1.3; }
+.channel .meta .k{ font-family:var(--kufi-ar); font-size:.74rem; color:rgba(246,240,230,.65); letter-spacing:.03em; }
+.channel .meta .v{ font-family:var(--serif-lat); font-size:1.15rem; color:var(--ivory); font-weight:600; direction:ltr; text-align:right; }
+@media(min-width:880px){ .contact .wrap{ grid-template-columns:1.05fr .95fr; } .contact-actions{ flex-direction:row; flex-wrap:wrap; } }
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.site-footer{ background:var(--ink); color:var(--ivory); padding-block:clamp(2.6rem,7vw,4rem); }
+.footer-grid{ display:grid; gap:1.6rem; grid-template-columns:1fr; align-items:start; }
+.footer-brand .ar{ font-family:var(--serif-ar); font-weight:700; font-size:1.4rem; color:var(--ivory); }
+.footer-brand .sub{ font-family:var(--kufi-ar); color:var(--gold-bright); font-size:.78rem; letter-spacing:.05em; margin-top:.2rem; }
+.footer-brand p{ color:rgba(246,240,230,.6); font-size:.92rem; margin-top:.9rem; max-width:38ch; }
+.footer-col h4{ font-family:var(--kufi-ar); font-size:.8rem; letter-spacing:.06em; color:var(--gold-bright); margin-bottom:.8rem; text-transform:uppercase; }
+.footer-col a, .footer-col p{ display:block; color:rgba(246,240,230,.72); font-size:.95rem; padding-block:.28rem;
+  transition:color .3s var(--ease); }
+.footer-col a:hover{ color:var(--gold-bright); }
+.credit{ border-top:1px solid rgba(246,240,230,.14); margin-top:clamp(2rem,5vw,3rem); padding-top:1.4rem;
+  display:flex; flex-wrap:wrap; gap:.6rem 1.2rem; justify-content:space-between; align-items:center; }
+.credit .by{ font-family:var(--kufi-ar); font-size:.86rem; color:rgba(246,240,230,.65); }
+.credit .by a{ color:var(--gold-bright); border-bottom:1px solid transparent; transition:border-color .3s; }
+.credit .by a:hover{ border-color:var(--gold-bright); }
+.credit .demo-tag{ font-family:var(--serif-lat); font-style:italic; font-size:.9rem; color:rgba(246,240,230,.5); letter-spacing:.04em; }
+@media(min-width:760px){ .footer-grid{ grid-template-columns:1.6fr 1fr 1fr; } }
+
+/* portfolio proof line */
+.portfolio-note{ font-family:var(--kufi-ar); font-size:.86rem; color:rgba(246,240,230,.62); margin-top:.6rem; }
+.portfolio-note a{ color:var(--gold-bright); border-bottom:1px solid rgba(220,180,90,.4); }
+
+/* floating mobile WhatsApp */
+.fab{
+  position:fixed; inset-block-end:clamp(1rem,4vw,1.6rem); inset-inline-end:clamp(1rem,4vw,1.6rem); z-index:60;
+  width:60px; height:60px; border-radius:50%; display:grid; place-items:center;
+  background:#1faf59; color:#fff; box-shadow:0 14px 34px -10px rgba(31,175,89,.7);
+  transition:transform .4s var(--ease); opacity:0; pointer-events:none; transform:translateY(20px) scale(.8);
+}
+.fab.show{ opacity:1; pointer-events:auto; transform:none; }
+.fab:hover{ transform:scale(1.08); }
+.fab svg{ width:30px; height:30px; }
+@media(min-width:880px){ .fab{ display:none; } }
+
+/* decorative divider */
+.divider{ display:flex; align-items:center; justify-content:center; gap:1rem; color:var(--gold); padding-block:clamp(2rem,6vw,3rem); }
+.divider::before, .divider::after{ content:""; height:1px; width:min(28vw,180px); background:linear-gradient(90deg,transparent,var(--gold-line)); }
+.divider span{ font-size:1.2rem; }
+</style>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header" id="header">
+  <a class="brand" href="#hero" aria-label="مجوهرات أبوسارة — الرئيسية">
+    <span class="mark" aria-hidden="true">A</span>
+    <span class="name">
+      <span class="ar">مجوهرات أبوسارة</span>
+      <span class="sub">عَدنان وعُمر · منذ جيلين</span>
+    </span>
+  </a>
+  <nav class="nav" aria-label="التنقل الرئيسي">
+    <a href="#about">نبذة</a>
+    <a href="#collections">المجموعات</a>
+    <a href="#gallery">المعرض</a>
+    <a href="#visit">الموقع</a>
+    <a href="#contact">تواصل</a>
+  </nav>
+  <a class="header-cta" href="https://wa.me/962799070487" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.82 9.82 0 001.523 5.262l-.999 3.648 3.815-1.001z"/></svg>
+    تواصل واتساب
+  </a>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow reveal">بيت صياغة ذهبية عائلي · عمّان</span>
+      <h1 class="reveal d1">
+        مجوهرات أبوسارة
+        <span class="accent">Abusara — Adnan &amp; Omar</span>
+      </h1>
+      <p class="who reveal d2">صياغةٌ تتوارثها العائلة، وثقةٌ يلبسها أهل عمّان.</p>
+      <p class="lead reveal d2">
+        من قلب الصويفية، يصوغ عدنان وعمر الذهب الأصفر بيدٍ خبيرة وذوقٍ هادئ —
+        قطعٌ كلاسيكية، نقشٌ عربيّ بالطلب، وخدمةٌ شخصية تجعل كل عميلٍ كأنه من العائلة.
+      </p>
+      <div class="hero-actions reveal d3">
+        <a class="btn btn-gold" href="#collections">اكتشف المجموعات</a>
+        <a class="btn btn-emerald" href="https://wa.me/962799070487" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.82 9.82 0 001.523 5.262l-.999 3.648 3.815-1.001z"/></svg>
+          احجز استشارتك
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal d2">
+      <div class="hero-photo">
+        <img src="assets/photo-1.jpg" alt="سوار ذهبي مصاغ يدوياً بنقش عربي وأحجار كريمة من مجوهرات أبوسارة" loading="eager" width="1280" height="960" />
+      </div>
+      <div class="hero-floating" aria-hidden="true">
+        <span><b>عمل</b>عائلي<br>جيلان</span>
+      </div>
+      <div class="hero-badge">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <span>
+          <span class="num">4.9</span>
+          <span class="cap">من ١٤١ تقييماً</span>
+        </span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRUST STRIP ================= -->
+<div class="trust-strip" aria-hidden="true">
+  <div class="trust-track">
+    <span>ذهب عيار ١٨ و ٢١</span><span>نقش عربي بالطلب</span><span>أطقم زفاف</span>
+    <span>تقييم ٤٫٩ نجوم</span><span>فرعا الصويفية وخلدا</span><span>خدمة شخصية</span>
+    <span>ذهب عيار ١٨ و ٢١</span><span>نقش عربي بالطلب</span><span>أطقم زفاف</span>
+    <span>تقييم ٤٫٩ نجوم</span><span>فرعا الصويفية وخلدا</span><span>خدمة شخصية</span>
+  </div>
+</div>
+
+<!-- ================= ABOUT ================= -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-photo reveal">
+      <img src="assets/photo-3.jpg" alt="خاتم ذهبي رقيق بحجرٍ كريم من مجوهرات أبوسارة" loading="lazy" width="720" height="960" />
+      <span class="seal">صياغةٌ تُلبَس كل يوم</span>
+    </div>
+    <div class="about-copy">
+      <span class="eyebrow reveal">نبذة عنّا</span>
+      <h2 class="section-title reveal d1">حكايةُ أخوين، وذهبٌ يحمل اسم العائلة</h2>
+      <blockquote class="reveal d2">«لا نبيع قطعةً فحسب — نُسلّمها كما لو كانت لأحد أحبّتنا.»</blockquote>
+      <p class="lead reveal d2">
+        بدأت مجوهرات أبوسارة من شغف العائلة بالصياغة، وكبرت على يد الأخوين
+        <strong>عدنان</strong> و<strong>عمر</strong> اللذين جعلا من الإتقان والصدق عنواناً.
+      </p>
+      <p class="reveal d3">
+        في معرضنا بالصويفية تجد الذهب الأصفر الكلاسيكي، الأساور المنقوشة بالخط العربي،
+        خواتم الخطوبة، وأطقم الزفاف — كلّها مختارةٌ بعينٍ تعرف الفرق بين القطعة العادية
+        والقطعة التي تبقى. نُرشدك بصدق، نشرح لك العيار والوزن، ونصوغ لك ما يشبهك.
+      </p>
+      <p class="signature reveal d3">عدنان وعمر <small>— مؤسِّسا أبوسارة</small></p>
+
+      <div class="stats reveal d3">
+        <div class="stat"><div class="v">4.9★</div><div class="l">تقييم العملاء</div></div>
+        <div class="stat"><div class="v">141</div><div class="l">تقييم موثّق</div></div>
+        <div class="stat"><div class="v">2</div><div class="l">فرعان في عمّان</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider wrap" aria-hidden="true"><span>✦</span></div>
+
+<!-- ================= COLLECTIONS ================= -->
+<section class="collections" id="collections">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow reveal">المجموعات</span>
+      <h2 class="section-title reveal d1">قطعٌ لكل لحظةٍ تستحق الذهب</h2>
+      <p class="lead reveal d2">من الهدية اليومية إلى يوم العمر — تشكيلةٌ مصاغة بإتقان وذوقٍ هادئ.</p>
+    </div>
+    <div class="coll-grid">
+      <article class="coll-card reveal">
+        <span class="coll-num">٠١</span>
+        <h3>الأساور المنقوشة</h3>
+        <p>أساور ذهبية بسلاسل كوبية وألواح منقوشة بالخط العربي — اسمٌ، آية، أو عبارة تختارها أنت.</p>
+        <span class="tag">نقش بالطلب · عيار ٢١</span>
+      </article>
+      <article class="coll-card reveal d1">
+        <span class="coll-num">٠٢</span>
+        <h3>خواتم الخطوبة</h3>
+        <p>خواتم سوليتير وهالة بأحجار كريمة مختارة، تُصاغ لتُقال بها كلمة «نعم».</p>
+        <span class="tag">تصميم خاص · أحجار مختارة</span>
+      </article>
+      <article class="coll-card reveal d2">
+        <span class="coll-num">٠٣</span>
+        <h3>أطقم الزفاف</h3>
+        <p>أطقم متكاملة — قلادة وأقراط وأساور وخاتم — منسّقة بانسجامٍ لليلة العمر.</p>
+        <span class="tag">طقم كامل · تنسيق احترافي</span>
+      </article>
+      <article class="coll-card reveal">
+        <span class="coll-num">٠٤</span>
+        <h3>سلاسل وقلائد</h3>
+        <p>قلائد ذهبية كلاسيكية وعصرية، بأوزانٍ متعددة تناسب الإطلالة اليومية والمناسبات.</p>
+        <span class="tag">عيار ١٨ و ٢١</span>
+      </article>
+      <article class="coll-card reveal d1">
+        <span class="coll-num">٠٥</span>
+        <h3>هدايا المواليد</h3>
+        <p>قطعٌ صغيرةٌ رقيقة تحمل اسماً أو تاريخاً — لتبقى الذكرى ذهباً يُلبَس.</p>
+        <span class="tag">نقش الاسم · تغليف هدايا</span>
+      </article>
+      <article class="coll-card reveal d2">
+        <span class="coll-num">٠٦</span>
+        <h3>صياغة حسب الطلب</h3>
+        <p>عندك فكرة؟ نصوغها لك. من الرسم الأولي حتى القطعة النهائية، بإشرافٍ شخصيّ من عدنان وعمر.</p>
+        <span class="tag">تصميم من الصفر</span>
+      </article>
+    </div>
+    <div class="hero-actions reveal" style="margin-top:clamp(2rem,5vw,3rem)">
+      <a class="btn btn-gold" href="https://wa.me/962799070487?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%85%D8%AC%D9%88%D9%87%D8%B1%D8%A7%D8%AA%20%D8%A3%D8%A8%D9%88%D8%B3%D8%A7%D8%B1%D8%A9" target="_blank" rel="noopener">استفسر عن قطعة</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow reveal">المعرض</span>
+        <h2 class="section-title reveal d1">من معرضنا، إلى يدك</h2>
+      </div>
+      <p class="lead reveal d2" style="max-width:34ch">صورٌ حقيقية لقطعٍ خرجت من معرض أبوسارة.</p>
+    </div>
+    <div class="g-grid">
+      <figure class="g-item feature tall reveal">
+        <img src="assets/photo-2.jpg" alt="سوار ذهبي بسلسلة كوبية ولوحة منقوشة بالخط العربي في علبة المجوهرات" loading="lazy" width="540" height="960" />
+        <figcaption class="g-cap">سوار منقوش · عيار ٢١</figcaption>
+      </figure>
+      <figure class="g-item wide reveal d1">
+        <img src="assets/photo-1.jpg" alt="سوار ذهبي بأحجار كريمة زرقاء ونقش عربي معروض في علبة مخملية" loading="lazy" width="1280" height="960" />
+        <figcaption class="g-cap">سوار بأحجار كريمة · بالطلب</figcaption>
+      </figure>
+      <figure class="g-item wide reveal d2">
+        <img src="assets/photo-3.jpg" alt="خاتم ذهبي رقيق بحجرٍ كريم على اليد" loading="lazy" width="720" height="960" />
+        <figcaption class="g-cap">خاتم سوليتير رقيق</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= VISIT / HOURS / MAP ================= -->
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow reveal">ساعات العمل والموقع</span>
+      <h2 class="section-title reveal d1">زورونا في الصويفية أو خلدا</h2>
+    </div>
+    <div class="visit-grid">
+      <div class="hours-card reveal d1">
+        <span class="open-pill"><span class="dot" aria-hidden="true"></span>مفتوح الآن · حتى ٩٫٠٠ مساءً</span>
+        <h3>ساعات العمل</h3>
+        <ul class="hours-list">
+          <li><span class="day">السبت – الخميس</span><span class="time" dir="ltr">10:00 AM – 9:00 PM</span></li>
+          <li><span class="day">الجمعة</span><span class="time" dir="ltr">2:00 PM – 9:00 PM</span></li>
+        </ul>
+        <p style="font-family:var(--kufi-ar); font-size:.84rem; color:var(--ink-soft); margin-top:.9rem">
+          نستقبلكم يومياً حتى التاسعة مساءً — ويسعدنا تنسيق موعدٍ خاص للمناسبات.
+        </p>
+
+        <div class="branches">
+          <div class="branch">
+            <svg class="pin" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 00-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z"/></svg>
+            <span><b>فرع الصويفية</b><span>شارع القمّة، الصويفية — عمّان</span></span>
+          </div>
+          <div class="branch">
+            <svg class="pin" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 00-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z"/></svg>
+            <span><b>فرع خلدا</b><span>خلدا — عمّان</span></span>
+          </div>
+        </div>
+
+        <div class="map-actions">
+          <a class="btn btn-emerald" href="https://www.google.com/maps/place/Abusara+Jewelry/@31.956731,35.8654066,17z/data=!4m2!3m1!1s0x151ca1b752ebab95:0x9101d979dd1dce7b" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 00-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z"/></svg>
+            احصل على الاتجاهات
+          </a>
+        </div>
+      </div>
+
+      <div class="map-frame reveal d2">
+        <iframe src="https://maps.google.com/maps?q=31.956731,35.8654066&z=17&hl=ar&output=embed"
+          title="موقع مجوهرات أبوسارة على خرائط جوجل" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="contact-copy">
+      <span class="eyebrow reveal">تواصل معنا</span>
+      <h2 class="reveal d1">حدّثنا عن القطعة التي تحلم بها</h2>
+      <p class="lead reveal d2">
+        راسلنا على واتساب وأرسل لنا فكرتك أو صورة لما يعجبك — سيردّ عليك عدنان أو عمر شخصياً،
+        ونساعدك في اختيار أو صياغة القطعة المناسبة.
+      </p>
+      <div class="contact-actions reveal d2">
+        <a class="btn btn-wa" href="https://wa.me/962799070487?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%85%D8%AC%D9%88%D9%87%D8%B1%D8%A7%D8%AA%20%D8%A3%D8%A8%D9%88%D8%B3%D8%A7%D8%B1%D8%A9" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.82 9.82 0 001.523 5.262l-.999 3.648 3.815-1.001z"/></svg>
+          تواصل عبر واتساب
+        </a>
+      </div>
+    </div>
+
+    <div class="contact-channels reveal d2">
+      <a class="channel" href="https://wa.me/962799070487" target="_blank" rel="noopener">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.82 9.82 0 001.523 5.262l-.999 3.648 3.815-1.001z"/></svg></span>
+        <span class="meta"><span class="k">واتساب</span><span class="v">+962 79 907 0487</span></span>
+      </a>
+      <a class="channel" href="tel:+962799070487">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 006.6 6.6l2.2-2.2a1 1 0 011-.24 11.4 11.4 0 003.6.58 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.58 3.6a1 1 0 01-.24 1l-2.24 2.2z"/></svg></span>
+        <span class="meta"><span class="k">اتصال هاتفي</span><span class="v">+962 79 907 0487</span></span>
+      </a>
+      <a class="channel" href="https://instagram.com/abusarajewelry" target="_blank" rel="noopener">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.43.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s0 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.43.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58 0-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 01-1.38-.9 3.7 3.7 0 01-.9-1.38c-.16-.43-.36-1.06-.41-2.23C2.21 15.58 2.2 15.2 2.2 12s0-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.43-.16 1.06-.36 2.23-.41C8.42 2.21 8.8 2.2 12 2.2zm0 1.8c-3.15 0-3.5.01-4.74.07-1.14.05-1.76.24-2.17.4-.55.21-.94.47-1.35.88-.41.41-.67.8-.88 1.35-.16.41-.35 1.03-.4 2.17C2.41 8.5 2.4 8.85 2.4 12s.01 3.5.07 4.74c.05 1.14.24 1.76.4 2.17.21.55.47.94.88 1.35.41.41.8.67 1.35.88.41.16 1.03.35 2.17.4 1.24.06 1.59.07 4.74.07s3.5-.01 4.74-.07c1.14-.05 1.76-.24 2.17-.4.55-.21.94-.47 1.35-.88.41-.41.67-.8.88-1.35.16-.41.35-1.03.4-2.17.06-1.24.07-1.59.07-4.74s-.01-3.5-.07-4.74c-.05-1.14-.24-1.76-.4-2.17a3.6 3.6 0 00-.88-1.35 3.6 3.6 0 00-1.35-.88c-.41-.16-1.03-.35-2.17-.4C15.5 4.01 15.15 4 12 4zm0 3.06A4.94 4.94 0 1012 16.94 4.94 4.94 0 0012 7.06zm0 8.14A3.2 3.2 0 1112 8.8a3.2 3.2 0 010 6.4zm6.3-8.34a1.15 1.15 0 11-2.3 0 1.15 1.15 0 012.3 0z"/></svg></span>
+        <span class="meta"><span class="k">إنستغرام</span><span class="v">@abusarajewelry</span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <div class="ar">مجوهرات أبوسارة</div>
+      <div class="sub">عَدنان وعُمر · صياغة عائلية</div>
+      <p>بيت صياغة ذهبية عائليّ في عمّان — الصويفية وخلدا. ذهبٌ يُصاغ بإتقان، ويُلبَس بثقة.</p>
+    </div>
+    <div class="footer-col">
+      <h4>روابط</h4>
+      <a href="#about">نبذة عنّا</a>
+      <a href="#collections">المجموعات</a>
+      <a href="#gallery">المعرض</a>
+      <a href="#visit">الموقع والساعات</a>
+      <a href="#contact">تواصل معنا</a>
+    </div>
+    <div class="footer-col">
+      <h4>تواصل</h4>
+      <a href="https://wa.me/962799070487" target="_blank" rel="noopener">واتساب · 0790070487</a>
+      <a href="tel:+962799070487">اتصال هاتفي</a>
+      <a href="https://instagram.com/abusarajewelry" target="_blank" rel="noopener">إنستغرام @abusarajewelry</a>
+      <p>شارع القمّة، الصويفية — عمّان</p>
+    </div>
+  </div>
+  <div class="wrap credit">
+    <span class="by">
+      صُمّم بواسطة <a href="https://aro.solutions" target="_blank" rel="noopener">ARO Solutions</a>
+      · من أعمالنا أيضاً <a href="https://khalilijewellery.com" target="_blank" rel="noopener">Khalili Jewellery</a>
+    </span>
+    <span class="demo-tag">Demo by ARO Solutions</span>
+  </div>
+</footer>
+
+<!-- floating WhatsApp (mobile) -->
+<a class="fab" id="fab" href="https://wa.me/962799070487" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.82 9.82 0 001.523 5.262l-.999 3.648 3.815-1.001z"/></svg>
+</a>
+
+<script>
+(function(){
+  var header = document.getElementById('header');
+  var fab = document.getElementById('fab');
+  var ticking = false;
+  function onScroll(){
+    var y = window.pageYOffset || document.documentElement.scrollTop;
+    if(y > 24){ header.classList.add('scrolled'); } else { header.classList.remove('scrolled'); }
+    if(y > 600){ fab.classList.add('show'); } else { fab.classList.remove('show'); }
+    ticking = false;
+  }
+  window.addEventListener('scroll', function(){
+    if(!ticking){ window.requestAnimationFrame(onScroll); ticking = true; }
+  }, {passive:true});
+  onScroll();
+
+  // IntersectionObserver scroll-reveal
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window && !reduce){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:0.12, rootMargin:'0px 0px -8% 0px'});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  // gentle parallax on hero photo (transform only, rAF-throttled)
+  if(!reduce){
+    var heroPhoto = document.querySelector('.hero-photo img');
+    var pTick = false;
+    window.addEventListener('scroll', function(){
+      if(pTick || !heroPhoto) return;
+      pTick = true;
+      window.requestAnimationFrame(function(){
+        var y = window.pageYOffset || 0;
+        if(y < 900){ heroPhoto.style.transform = 'scale(1.06) translateY(' + (y * 0.05) + 'px)'; }
+        pTick = false;
+      });
+    }, {passive:true});
+  }
+})();
+</script>
+</body>
+</html>
